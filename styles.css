@@ -507,7 +507,7 @@ section {
 }
 
 .anniversary-number {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-heading);
   font-size: 2.5rem;
   font-weight: 600;
   line-height: 1;
@@ -516,7 +516,7 @@ section {
 }
 
 .anniversary-text {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-body);
   font-size: 0.85rem;
   font-weight: 500;
   letter-spacing: 0.1em;
